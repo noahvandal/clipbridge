@@ -6,12 +6,12 @@ on the computer you want to add. It works on Windows, macOS and Linux.
 ````text
 Install ClipBridge on this computer. It's my LAN clipboard-sync tool for the computers on my KVM switch. It runs in the background, syncs text and images with my other computers, and must start automatically at login.
 
-Repo (private, mine): https://github.com/noahvandal/clipbridge
+Repo: https://github.com/noahvandal/clipbridge
 
 Steps:
 
 1. Detect the OS. Clone the repo into the home folder as ~/ClipBridge (Windows: %USERPROFILE%\ClipBridge).
-   It's private: use `gh repo clone noahvandal/clipbridge ~/ClipBridge` if the GitHub CLI is logged in. Otherwise run `gh auth login` or ask me how to authenticate. If ~/ClipBridge already exists, `git pull` instead.
+   Use `git clone https://github.com/noahvandal/clipbridge.git ~/ClipBridge` (it's public, no login needed). If ~/ClipBridge already exists, `git pull` instead.
 
 2. Make sure Python 3.9+ is installed. If it isn't, tell me and suggest how to install it (Windows: python.org installer with "Add to PATH", or `winget install Python.Python.3.12`).
    Create a virtual environment at ~/ClipBridge/venv and install the requirements into it:

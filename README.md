@@ -20,7 +20,7 @@ Nothing leaves your LAN.
 
 ## 1. Install on each computer
 
-Get the code onto each computer, e.g. `gh repo clone noahvandal/clipbridge ~/ClipBridge`.
+Get the code onto each computer, e.g. `git clone https://github.com/noahvandal/clipbridge.git ~/ClipBridge`.
 
 ### Mac
 ```bash
